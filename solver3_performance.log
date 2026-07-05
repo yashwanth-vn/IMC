@@ -1,0 +1,244 @@
+Solver3 Performance Simulation Log
+========================================
+Step 0: ash_mid=10000, pep_mid=2000, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 1: ash_mid=9999, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 2: ash_mid=9999, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 3: ash_mid=10000, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 4: ash_mid=9999, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 5: ash_mid=10000, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 6: ash_mid=10001, pep_mid=2002, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 7: ash_mid=10000, pep_mid=2000, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 8: ash_mid=10000, pep_mid=2002, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 9: ash_mid=10000, pep_mid=2003, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 10: ash_mid=10001, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 11: ash_mid=10001, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 12: ash_mid=10003, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 13: ash_mid=10003, pep_mid=2002, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 14: ash_mid=10005, pep_mid=2000, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 15: ash_mid=10006, pep_mid=1998, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 16: ash_mid=10001, pep_mid=1998, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 17: ash_mid=9999, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 18: ash_mid=10000, pep_mid=1998, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 19: ash_mid=10002, pep_mid=1996, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 20: ash_mid=10002, pep_mid=1996, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 21: ash_mid=10002, pep_mid=1997, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 22: ash_mid=10003, pep_mid=1998, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 23: ash_mid=10005, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 24: ash_mid=10003, pep_mid=1998, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 25: ash_mid=10002, pep_mid=1999, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 26: ash_mid=10002, pep_mid=2003, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 27: ash_mid=10000, pep_mid=2001, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 28: ash_mid=10002, pep_mid=2004, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 29: ash_mid=10003, pep_mid=2005, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 30: ash_mid=10006, pep_mid=2005, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 0}, cash=0.00, portfolio_value=0.00
+  no orders generated
+Step 31: ash_mid=10003, pep_mid=2005, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 7}, cash=-14035.00, portfolio_value=0.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2005, quantity=7
+Step 32: ash_mid=10005, pep_mid=2003, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 10}, cash=-20044.00, portfolio_value=-14.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2003, quantity=3
+Step 33: ash_mid=10005, pep_mid=2003, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 11}, cash=-22047.00, portfolio_value=-14.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2003, quantity=1
+Step 34: ash_mid=10004, pep_mid=2005, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 12}, cash=-24052.00, portfolio_value=8.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2005, quantity=1
+Step 35: ash_mid=10005, pep_mid=2008, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 13}, cash=-26060.00, portfolio_value=44.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2008, quantity=1
+Step 36: ash_mid=10007, pep_mid=2007, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 14}, cash=-28067.00, portfolio_value=31.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2007, quantity=1
+Step 37: ash_mid=10005, pep_mid=2006, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 15}, cash=-30073.00, portfolio_value=17.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2006, quantity=1
+Step 38: ash_mid=10007, pep_mid=2006, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 16}, cash=-32079.00, portfolio_value=17.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2006, quantity=1
+Step 39: ash_mid=10007, pep_mid=2007, position={'ASH_COATED_OSMIUM': -1, 'INTARIAN_PEPPER_ROOT': 17}, cash=-24080.00, portfolio_value=32.00
+  order: product=ASH_COATED_OSMIUM, price=10006, quantity=-1
+  order: product=INTARIAN_PEPPER_ROOT, price=2007, quantity=1
+Step 40: ash_mid=10006, pep_mid=2007, position={'ASH_COATED_OSMIUM': -1, 'INTARIAN_PEPPER_ROOT': 18}, cash=-26087.00, portfolio_value=33.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2007, quantity=1
+Step 41: ash_mid=10002, pep_mid=2005, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 19}, cash=-38095.00, portfolio_value=0.00
+  order: product=ASH_COATED_OSMIUM, price=10003, quantity=1
+  order: product=INTARIAN_PEPPER_ROOT, price=2005, quantity=1
+Step 42: ash_mid=10001, pep_mid=2006, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40101.00, portfolio_value=19.00
+  order: product=INTARIAN_PEPPER_ROOT, price=2006, quantity=1
+Step 43: ash_mid=10003, pep_mid=2006, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40101.00, portfolio_value=19.00
+  no orders generated
+Step 44: ash_mid=10004, pep_mid=2007, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40101.00, portfolio_value=39.00
+  no orders generated
+Step 45: ash_mid=10006, pep_mid=2008, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40101.00, portfolio_value=59.00
+  no orders generated
+Step 46: ash_mid=10007, pep_mid=2007, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40101.00, portfolio_value=39.00
+  no orders generated
+Step 47: ash_mid=10008, pep_mid=2008, position={'ASH_COATED_OSMIUM': -2, 'INTARIAN_PEPPER_ROOT': 20}, cash=-20087.00, portfolio_value=57.00
+  order: product=ASH_COATED_OSMIUM, price=10007, quantity=-2
+Step 48: ash_mid=10011, pep_mid=2008, position={'ASH_COATED_OSMIUM': -13, 'INTARIAN_PEPPER_ROOT': 20}, cash=90023.00, portfolio_value=40.00
+  order: product=ASH_COATED_OSMIUM, price=10010, quantity=-11
+Step 49: ash_mid=10015, pep_mid=2008, position={'ASH_COATED_OSMIUM': -15, 'INTARIAN_PEPPER_ROOT': 20}, cash=110051.00, portfolio_value=-14.00
+  order: product=ASH_COATED_OSMIUM, price=10014, quantity=-2
+Step 50: ash_mid=10018, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-60.00
+  order: product=ASH_COATED_OSMIUM, price=10017, quantity=-1
+Step 51: ash_mid=10017, pep_mid=2007, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-64.00
+  no orders generated
+Step 52: ash_mid=10017, pep_mid=2009, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-24.00
+  no orders generated
+Step 53: ash_mid=10018, pep_mid=2010, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-20.00
+  no orders generated
+Step 54: ash_mid=10013, pep_mid=2011, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=80.00
+  no orders generated
+Step 55: ash_mid=10015, pep_mid=2011, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=48.00
+  no orders generated
+Step 56: ash_mid=10013, pep_mid=2011, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=80.00
+  no orders generated
+Step 57: ash_mid=10017, pep_mid=2010, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-4.00
+  no orders generated
+Step 58: ash_mid=10016, pep_mid=2012, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=52.00
+  no orders generated
+Step 59: ash_mid=10015, pep_mid=2012, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=68.00
+  no orders generated
+Step 60: ash_mid=10015, pep_mid=2010, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=28.00
+  no orders generated
+Step 61: ash_mid=10016, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-28.00
+  no orders generated
+Step 62: ash_mid=10017, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-44.00
+  no orders generated
+Step 63: ash_mid=10022, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-124.00
+  no orders generated
+Step 64: ash_mid=10025, pep_mid=2006, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-212.00
+  no orders generated
+Step 65: ash_mid=10024, pep_mid=2006, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-196.00
+  no orders generated
+Step 66: ash_mid=10028, pep_mid=2004, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-300.00
+  no orders generated
+Step 67: ash_mid=10030, pep_mid=2004, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-332.00
+  no orders generated
+Step 68: ash_mid=10033, pep_mid=2005, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-360.00
+  no orders generated
+Step 69: ash_mid=10033, pep_mid=2004, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-380.00
+  no orders generated
+Step 70: ash_mid=10031, pep_mid=2005, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-328.00
+  no orders generated
+Step 71: ash_mid=10030, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-252.00
+  no orders generated
+Step 72: ash_mid=10029, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-236.00
+  no orders generated
+Step 73: ash_mid=10026, pep_mid=2007, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-208.00
+  no orders generated
+Step 74: ash_mid=10026, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-188.00
+  no orders generated
+Step 75: ash_mid=10029, pep_mid=2008, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-236.00
+  no orders generated
+Step 76: ash_mid=10027, pep_mid=2009, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-184.00
+  no orders generated
+Step 77: ash_mid=10028, pep_mid=2009, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-200.00
+  no orders generated
+Step 78: ash_mid=10027, pep_mid=2011, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-144.00
+  no orders generated
+Step 79: ash_mid=10027, pep_mid=2012, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-124.00
+  no orders generated
+Step 80: ash_mid=10029, pep_mid=2013, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-136.00
+  no orders generated
+Step 81: ash_mid=10030, pep_mid=2016, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-92.00
+  no orders generated
+Step 82: ash_mid=10030, pep_mid=2015, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-112.00
+  no orders generated
+Step 83: ash_mid=10031, pep_mid=2018, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-68.00
+  no orders generated
+Step 84: ash_mid=10031, pep_mid=2018, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-68.00
+  no orders generated
+Step 85: ash_mid=10033, pep_mid=2017, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-120.00
+  no orders generated
+Step 86: ash_mid=10030, pep_mid=2018, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-52.00
+  no orders generated
+Step 87: ash_mid=10030, pep_mid=2017, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-72.00
+  no orders generated
+Step 88: ash_mid=10032, pep_mid=2017, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-104.00
+  no orders generated
+Step 89: ash_mid=10030, pep_mid=2018, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-52.00
+  no orders generated
+Step 90: ash_mid=10030, pep_mid=2016, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-92.00
+  no orders generated
+Step 91: ash_mid=10031, pep_mid=2016, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-108.00
+  no orders generated
+Step 92: ash_mid=10029, pep_mid=2016, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-76.00
+  no orders generated
+Step 93: ash_mid=10030, pep_mid=2015, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-112.00
+  no orders generated
+Step 94: ash_mid=10031, pep_mid=2017, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-88.00
+  no orders generated
+Step 95: ash_mid=10029, pep_mid=2017, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=-56.00
+  no orders generated
+Step 96: ash_mid=10029, pep_mid=2021, position={'ASH_COATED_OSMIUM': -16, 'INTARIAN_PEPPER_ROOT': 20}, cash=120068.00, portfolio_value=24.00
+  no orders generated
+Step 97: ash_mid=10026, pep_mid=2022, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=76.00
+  order: product=ASH_COATED_OSMIUM, price=10027, quantity=16
+Step 98: ash_mid=10025, pep_mid=2021, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=56.00
+  no orders generated
+Step 99: ash_mid=10029, pep_mid=2021, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=56.00
+  no orders generated
+Step 100: ash_mid=10033, pep_mid=2020, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=36.00
+  no orders generated
+Step 101: ash_mid=10034, pep_mid=2020, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=36.00
+  no orders generated
+Step 102: ash_mid=10033, pep_mid=2020, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=36.00
+  no orders generated
+Step 103: ash_mid=10032, pep_mid=2020, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=36.00
+  no orders generated
+Step 104: ash_mid=10028, pep_mid=2023, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=96.00
+  no orders generated
+Step 105: ash_mid=10028, pep_mid=2025, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=136.00
+  no orders generated
+Step 106: ash_mid=10026, pep_mid=2026, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=156.00
+  no orders generated
+Step 107: ash_mid=10032, pep_mid=2024, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=116.00
+  no orders generated
+Step 108: ash_mid=10029, pep_mid=2023, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=96.00
+  no orders generated
+Step 109: ash_mid=10030, pep_mid=2024, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=116.00
+  no orders generated
+Step 110: ash_mid=10032, pep_mid=2024, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=116.00
+  no orders generated
+Step 111: ash_mid=10029, pep_mid=2023, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=96.00
+  no orders generated
+Step 112: ash_mid=10032, pep_mid=2023, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=96.00
+  no orders generated
+Step 113: ash_mid=10028, pep_mid=2023, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=96.00
+  no orders generated
+Step 114: ash_mid=10031, pep_mid=2026, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=156.00
+  no orders generated
+Step 115: ash_mid=10032, pep_mid=2027, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=176.00
+  no orders generated
+Step 116: ash_mid=10029, pep_mid=2025, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=136.00
+  no orders generated
+Step 117: ash_mid=10029, pep_mid=2026, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=156.00
+  no orders generated
+Step 118: ash_mid=10031, pep_mid=2025, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=136.00
+  no orders generated
+Step 119: ash_mid=10028, pep_mid=2024, position={'ASH_COATED_OSMIUM': 0, 'INTARIAN_PEPPER_ROOT': 20}, cash=-40364.00, portfolio_value=116.00
+  no orders generated

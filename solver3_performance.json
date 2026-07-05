@@ -1,0 +1,1564 @@
+{
+  "steps": [
+    {
+      "step": 0,
+      "ash_mid": 10000,
+      "pep_mid": 2000,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 1,
+      "ash_mid": 9999,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 2,
+      "ash_mid": 9999,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 3,
+      "ash_mid": 10000,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 4,
+      "ash_mid": 9999,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 5,
+      "ash_mid": 10000,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 6,
+      "ash_mid": 10001,
+      "pep_mid": 2002,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 7,
+      "ash_mid": 10000,
+      "pep_mid": 2000,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 8,
+      "ash_mid": 10000,
+      "pep_mid": 2002,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 9,
+      "ash_mid": 10000,
+      "pep_mid": 2003,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 10,
+      "ash_mid": 10001,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 11,
+      "ash_mid": 10001,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 12,
+      "ash_mid": 10003,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 13,
+      "ash_mid": 10003,
+      "pep_mid": 2002,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 14,
+      "ash_mid": 10005,
+      "pep_mid": 2000,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 15,
+      "ash_mid": 10006,
+      "pep_mid": 1998,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 16,
+      "ash_mid": 10001,
+      "pep_mid": 1998,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 17,
+      "ash_mid": 9999,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 18,
+      "ash_mid": 10000,
+      "pep_mid": 1998,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 19,
+      "ash_mid": 10002,
+      "pep_mid": 1996,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 20,
+      "ash_mid": 10002,
+      "pep_mid": 1996,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 21,
+      "ash_mid": 10002,
+      "pep_mid": 1997,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 22,
+      "ash_mid": 10003,
+      "pep_mid": 1998,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 23,
+      "ash_mid": 10005,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 24,
+      "ash_mid": 10003,
+      "pep_mid": 1998,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 25,
+      "ash_mid": 10002,
+      "pep_mid": 1999,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 26,
+      "ash_mid": 10002,
+      "pep_mid": 2003,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 27,
+      "ash_mid": 10000,
+      "pep_mid": 2001,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 28,
+      "ash_mid": 10002,
+      "pep_mid": 2004,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 29,
+      "ash_mid": 10003,
+      "pep_mid": 2005,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 30,
+      "ash_mid": 10006,
+      "pep_mid": 2005,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 0
+      },
+      "cash": 0.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 31,
+      "ash_mid": 10003,
+      "pep_mid": 2005,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2005,
+          "quantity": 7
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 7
+      },
+      "cash": -14035.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 32,
+      "ash_mid": 10005,
+      "pep_mid": 2003,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2003,
+          "quantity": 3
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 10
+      },
+      "cash": -20044.0,
+      "portfolio_value": -14.0
+    },
+    {
+      "step": 33,
+      "ash_mid": 10005,
+      "pep_mid": 2003,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2003,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 11
+      },
+      "cash": -22047.0,
+      "portfolio_value": -14.0
+    },
+    {
+      "step": 34,
+      "ash_mid": 10004,
+      "pep_mid": 2005,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2005,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 12
+      },
+      "cash": -24052.0,
+      "portfolio_value": 8.0
+    },
+    {
+      "step": 35,
+      "ash_mid": 10005,
+      "pep_mid": 2008,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2008,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 13
+      },
+      "cash": -26060.0,
+      "portfolio_value": 44.0
+    },
+    {
+      "step": 36,
+      "ash_mid": 10007,
+      "pep_mid": 2007,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2007,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 14
+      },
+      "cash": -28067.0,
+      "portfolio_value": 31.0
+    },
+    {
+      "step": 37,
+      "ash_mid": 10005,
+      "pep_mid": 2006,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2006,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 15
+      },
+      "cash": -30073.0,
+      "portfolio_value": 17.0
+    },
+    {
+      "step": 38,
+      "ash_mid": 10007,
+      "pep_mid": 2006,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2006,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 16
+      },
+      "cash": -32079.0,
+      "portfolio_value": 17.0
+    },
+    {
+      "step": 39,
+      "ash_mid": 10007,
+      "pep_mid": 2007,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10006,
+          "quantity": -1
+        },
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2007,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -1,
+        "INTARIAN_PEPPER_ROOT": 17
+      },
+      "cash": -24080.0,
+      "portfolio_value": 32.0
+    },
+    {
+      "step": 40,
+      "ash_mid": 10006,
+      "pep_mid": 2007,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2007,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -1,
+        "INTARIAN_PEPPER_ROOT": 18
+      },
+      "cash": -26087.0,
+      "portfolio_value": 33.0
+    },
+    {
+      "step": 41,
+      "ash_mid": 10002,
+      "pep_mid": 2005,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10003,
+          "quantity": 1
+        },
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2005,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 19
+      },
+      "cash": -38095.0,
+      "portfolio_value": 0.0
+    },
+    {
+      "step": 42,
+      "ash_mid": 10001,
+      "pep_mid": 2006,
+      "orders": [
+        {
+          "product": "INTARIAN_PEPPER_ROOT",
+          "price": 2006,
+          "quantity": 1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40101.0,
+      "portfolio_value": 19.0
+    },
+    {
+      "step": 43,
+      "ash_mid": 10003,
+      "pep_mid": 2006,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40101.0,
+      "portfolio_value": 19.0
+    },
+    {
+      "step": 44,
+      "ash_mid": 10004,
+      "pep_mid": 2007,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40101.0,
+      "portfolio_value": 39.0
+    },
+    {
+      "step": 45,
+      "ash_mid": 10006,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40101.0,
+      "portfolio_value": 59.0
+    },
+    {
+      "step": 46,
+      "ash_mid": 10007,
+      "pep_mid": 2007,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40101.0,
+      "portfolio_value": 39.0
+    },
+    {
+      "step": 47,
+      "ash_mid": 10008,
+      "pep_mid": 2008,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10007,
+          "quantity": -2
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -2,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -20087.0,
+      "portfolio_value": 57.0
+    },
+    {
+      "step": 48,
+      "ash_mid": 10011,
+      "pep_mid": 2008,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10010,
+          "quantity": -11
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -13,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 90023.0,
+      "portfolio_value": 40.0
+    },
+    {
+      "step": 49,
+      "ash_mid": 10015,
+      "pep_mid": 2008,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10014,
+          "quantity": -2
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -15,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 110051.0,
+      "portfolio_value": -14.0
+    },
+    {
+      "step": 50,
+      "ash_mid": 10018,
+      "pep_mid": 2008,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10017,
+          "quantity": -1
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -60.0
+    },
+    {
+      "step": 51,
+      "ash_mid": 10017,
+      "pep_mid": 2007,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -64.0
+    },
+    {
+      "step": 52,
+      "ash_mid": 10017,
+      "pep_mid": 2009,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -24.0
+    },
+    {
+      "step": 53,
+      "ash_mid": 10018,
+      "pep_mid": 2010,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -20.0
+    },
+    {
+      "step": 54,
+      "ash_mid": 10013,
+      "pep_mid": 2011,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 80.0
+    },
+    {
+      "step": 55,
+      "ash_mid": 10015,
+      "pep_mid": 2011,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 48.0
+    },
+    {
+      "step": 56,
+      "ash_mid": 10013,
+      "pep_mid": 2011,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 80.0
+    },
+    {
+      "step": 57,
+      "ash_mid": 10017,
+      "pep_mid": 2010,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -4.0
+    },
+    {
+      "step": 58,
+      "ash_mid": 10016,
+      "pep_mid": 2012,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 52.0
+    },
+    {
+      "step": 59,
+      "ash_mid": 10015,
+      "pep_mid": 2012,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 68.0
+    },
+    {
+      "step": 60,
+      "ash_mid": 10015,
+      "pep_mid": 2010,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 28.0
+    },
+    {
+      "step": 61,
+      "ash_mid": 10016,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -28.0
+    },
+    {
+      "step": 62,
+      "ash_mid": 10017,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -44.0
+    },
+    {
+      "step": 63,
+      "ash_mid": 10022,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -124.0
+    },
+    {
+      "step": 64,
+      "ash_mid": 10025,
+      "pep_mid": 2006,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -212.0
+    },
+    {
+      "step": 65,
+      "ash_mid": 10024,
+      "pep_mid": 2006,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -196.0
+    },
+    {
+      "step": 66,
+      "ash_mid": 10028,
+      "pep_mid": 2004,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -300.0
+    },
+    {
+      "step": 67,
+      "ash_mid": 10030,
+      "pep_mid": 2004,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -332.0
+    },
+    {
+      "step": 68,
+      "ash_mid": 10033,
+      "pep_mid": 2005,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -360.0
+    },
+    {
+      "step": 69,
+      "ash_mid": 10033,
+      "pep_mid": 2004,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -380.0
+    },
+    {
+      "step": 70,
+      "ash_mid": 10031,
+      "pep_mid": 2005,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -328.0
+    },
+    {
+      "step": 71,
+      "ash_mid": 10030,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -252.0
+    },
+    {
+      "step": 72,
+      "ash_mid": 10029,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -236.0
+    },
+    {
+      "step": 73,
+      "ash_mid": 10026,
+      "pep_mid": 2007,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -208.0
+    },
+    {
+      "step": 74,
+      "ash_mid": 10026,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -188.0
+    },
+    {
+      "step": 75,
+      "ash_mid": 10029,
+      "pep_mid": 2008,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -236.0
+    },
+    {
+      "step": 76,
+      "ash_mid": 10027,
+      "pep_mid": 2009,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -184.0
+    },
+    {
+      "step": 77,
+      "ash_mid": 10028,
+      "pep_mid": 2009,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -200.0
+    },
+    {
+      "step": 78,
+      "ash_mid": 10027,
+      "pep_mid": 2011,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -144.0
+    },
+    {
+      "step": 79,
+      "ash_mid": 10027,
+      "pep_mid": 2012,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -124.0
+    },
+    {
+      "step": 80,
+      "ash_mid": 10029,
+      "pep_mid": 2013,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -136.0
+    },
+    {
+      "step": 81,
+      "ash_mid": 10030,
+      "pep_mid": 2016,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -92.0
+    },
+    {
+      "step": 82,
+      "ash_mid": 10030,
+      "pep_mid": 2015,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -112.0
+    },
+    {
+      "step": 83,
+      "ash_mid": 10031,
+      "pep_mid": 2018,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -68.0
+    },
+    {
+      "step": 84,
+      "ash_mid": 10031,
+      "pep_mid": 2018,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -68.0
+    },
+    {
+      "step": 85,
+      "ash_mid": 10033,
+      "pep_mid": 2017,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -120.0
+    },
+    {
+      "step": 86,
+      "ash_mid": 10030,
+      "pep_mid": 2018,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -52.0
+    },
+    {
+      "step": 87,
+      "ash_mid": 10030,
+      "pep_mid": 2017,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -72.0
+    },
+    {
+      "step": 88,
+      "ash_mid": 10032,
+      "pep_mid": 2017,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -104.0
+    },
+    {
+      "step": 89,
+      "ash_mid": 10030,
+      "pep_mid": 2018,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -52.0
+    },
+    {
+      "step": 90,
+      "ash_mid": 10030,
+      "pep_mid": 2016,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -92.0
+    },
+    {
+      "step": 91,
+      "ash_mid": 10031,
+      "pep_mid": 2016,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -108.0
+    },
+    {
+      "step": 92,
+      "ash_mid": 10029,
+      "pep_mid": 2016,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -76.0
+    },
+    {
+      "step": 93,
+      "ash_mid": 10030,
+      "pep_mid": 2015,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -112.0
+    },
+    {
+      "step": 94,
+      "ash_mid": 10031,
+      "pep_mid": 2017,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -88.0
+    },
+    {
+      "step": 95,
+      "ash_mid": 10029,
+      "pep_mid": 2017,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": -56.0
+    },
+    {
+      "step": 96,
+      "ash_mid": 10029,
+      "pep_mid": 2021,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": -16,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": 120068.0,
+      "portfolio_value": 24.0
+    },
+    {
+      "step": 97,
+      "ash_mid": 10026,
+      "pep_mid": 2022,
+      "orders": [
+        {
+          "product": "ASH_COATED_OSMIUM",
+          "price": 10027,
+          "quantity": 16
+        }
+      ],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 76.0
+    },
+    {
+      "step": 98,
+      "ash_mid": 10025,
+      "pep_mid": 2021,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 56.0
+    },
+    {
+      "step": 99,
+      "ash_mid": 10029,
+      "pep_mid": 2021,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 56.0
+    },
+    {
+      "step": 100,
+      "ash_mid": 10033,
+      "pep_mid": 2020,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 36.0
+    },
+    {
+      "step": 101,
+      "ash_mid": 10034,
+      "pep_mid": 2020,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 36.0
+    },
+    {
+      "step": 102,
+      "ash_mid": 10033,
+      "pep_mid": 2020,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 36.0
+    },
+    {
+      "step": 103,
+      "ash_mid": 10032,
+      "pep_mid": 2020,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 36.0
+    },
+    {
+      "step": 104,
+      "ash_mid": 10028,
+      "pep_mid": 2023,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 96.0
+    },
+    {
+      "step": 105,
+      "ash_mid": 10028,
+      "pep_mid": 2025,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 136.0
+    },
+    {
+      "step": 106,
+      "ash_mid": 10026,
+      "pep_mid": 2026,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 156.0
+    },
+    {
+      "step": 107,
+      "ash_mid": 10032,
+      "pep_mid": 2024,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 116.0
+    },
+    {
+      "step": 108,
+      "ash_mid": 10029,
+      "pep_mid": 2023,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 96.0
+    },
+    {
+      "step": 109,
+      "ash_mid": 10030,
+      "pep_mid": 2024,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 116.0
+    },
+    {
+      "step": 110,
+      "ash_mid": 10032,
+      "pep_mid": 2024,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 116.0
+    },
+    {
+      "step": 111,
+      "ash_mid": 10029,
+      "pep_mid": 2023,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 96.0
+    },
+    {
+      "step": 112,
+      "ash_mid": 10032,
+      "pep_mid": 2023,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 96.0
+    },
+    {
+      "step": 113,
+      "ash_mid": 10028,
+      "pep_mid": 2023,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 96.0
+    },
+    {
+      "step": 114,
+      "ash_mid": 10031,
+      "pep_mid": 2026,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 156.0
+    },
+    {
+      "step": 115,
+      "ash_mid": 10032,
+      "pep_mid": 2027,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 176.0
+    },
+    {
+      "step": 116,
+      "ash_mid": 10029,
+      "pep_mid": 2025,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 136.0
+    },
+    {
+      "step": 117,
+      "ash_mid": 10029,
+      "pep_mid": 2026,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 156.0
+    },
+    {
+      "step": 118,
+      "ash_mid": 10031,
+      "pep_mid": 2025,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 136.0
+    },
+    {
+      "step": 119,
+      "ash_mid": 10028,
+      "pep_mid": 2024,
+      "orders": [],
+      "position": {
+        "ASH_COATED_OSMIUM": 0,
+        "INTARIAN_PEPPER_ROOT": 20
+      },
+      "cash": -40364.0,
+      "portfolio_value": 116.0
+    }
+  ],
+  "summary": {
+    "final_cash": -40364.0,
+    "final_positions": {
+      "ASH_COATED_OSMIUM": 0,
+      "INTARIAN_PEPPER_ROOT": 20
+    },
+    "final_portfolio_value": 116.0
+  }
+}
